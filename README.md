@@ -1,5 +1,6 @@
 # cockpit-cla
 
+
 A [Cockpit](https://cockpit-project.org/) module for the RHEL command-line assistant
 (the `command-line-assistant` package, the `c` command, powered by RHEL Lightspeed). It appears
 in the web console sidebar as **Assistant**, under Tools.
